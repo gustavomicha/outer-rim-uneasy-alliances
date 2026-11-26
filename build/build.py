@@ -297,8 +297,8 @@ def write_pwa_files(page_html):
         raw = base64.b64decode(app_icon(px, ss=2).split(",")[1])
         (ROOT / f"icon-{px}.png").write_bytes(raw)
     manifest = {
-        "name": "Uneasy Alliances — Outer Rim Co-op",
-        "short_name": "Uneasy Alliances",
+        "name": "Outer Rim Coop",
+        "short_name": "Outer Rim Coop",
         "description": "Playable version of the Uneasy Alliances fan-made cooperative expansion for Star Wars: Outer Rim.",
         "start_url": "./",
         "scope": "./",
