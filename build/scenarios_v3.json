@@ -1,0 +1,3540 @@
+[
+ {
+  "id": "spice",
+  "name": "The Spice of Life",
+  "stars": 1,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Palejo Reshad is a well known spice trader in the employ of Shalera the Hutt. He is looking for assistance in recovering a large shipment of spice that was seized by an Imperial patrol. He needs a crew that is efficient and expedient that can help him regain the spice before Shalera learns of his failure.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Procure an appropriate ship",
+       "text": "Have a ship with a base cost of at least 15,000 credits.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Establish yourselves as competent smugglers",
+       "text": "Deliver a combined total of 3 illegal cargo.",
+       "who": "Any Player",
+       "slots": 3
+      },
+      {
+       "icon": "1",
+       "title": "Get on Shalera the Hutt’s good side",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Learn about the Spice trade",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Palejo Reshad is impressed with the name your crew has made for itself. The job that he offers you is to track down the Spice shipment, recover it and return it to him before Shalera discovers his failure.",
+     "jobs": [
+      {
+       "title": "Track down the seized Spice shipment",
+       "skills": "Influence, Stealth, Ground Combat",
+       "dest": "Lothal (One Player)",
+       "card": 101
+      },
+      {
+       "title": "Track down the seized Spice shipment",
+       "skills": "Knowledge, Piloting, Ship Combat",
+       "dest": "The Imperial Patrol (One Player)",
+       "card": 102
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Nal Hutta",
+      "Spinward Core"
+     ],
+     "final": [
+      {
+       "title": "Infiltrate the Imperial impound facility and recover the shipment",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 103
+      },
+      {
+       "title": "Return the shipment to the smuggler",
+       "skills": "All Skills, Space Combat",
+       "dest": "Ring of Kafrene (Both Players)",
+       "card": 104
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Palejo Reshad is a well known spice trader in the employ of Shalera the Hutt. He is looking for assistance in recovering a large shipment of spice that was seized by an Imperial patrol. He needs a crew that is efficient and expedient that can help him regain the spice before Shalera learns of his failure.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Procure an appropriate ship",
+       "text": "Have a ship with a base cost of at least 15,000 credits.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Establish yourselves as competent smugglers",
+       "text": "Deliver a combined total of 5 illegal cargo.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "1",
+       "title": "Get on Shalera the Hutt’s good side",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Learn about the Spice trade",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Palejo Reshad is impressed with the name your crew has made for itself. The job that he offers you is to track down the Spice shipment, recover it and return it to him before Shalera discovers his failure.",
+     "jobs": [
+      {
+       "title": "Track down the seized Spice shipment",
+       "skills": "Influence, Stealth, Ground Combat",
+       "dest": "Lothal (Two Players)",
+       "card": 105
+      },
+      {
+       "title": "Track down the seized Spice shipment",
+       "skills": "Knowledge, Piloting, Ship Combat",
+       "dest": "The Imperial Patrol (One Player)",
+       "card": 106
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Nal Hutta",
+      "Spinward Core"
+     ],
+     "final": [
+      {
+       "title": "Infiltrate the Imperial impound facility and recover the shipment",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 107
+      },
+      {
+       "title": "Return the shipment to the smuggler",
+       "skills": "All Skills, Space Combat",
+       "dest": "Ring of Kafrene (All Players)",
+       "card": 108
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Palejo Reshad is a well known spice trader in the employ of Shalera the Hutt. He is looking for assistance in recovering a large shipment of spice that was seized by an Imperial patrol. He needs a crew that is efficient and expedient that can help him regain the spice before Shalera learns of his failure.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Procure an appropriate ship",
+       "text": "Have a ship with a base cost of at least 15,000 credits.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Establish yourselves as competent smugglers",
+       "text": "Deliver a combined total of 6 illegal cargo.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Get on Shalera the Hutt’s good side",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Learn about the Spice trade",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Palejo Reshad is impressed with the name your crew has made for itself. The job that he offers you is to track down the Spice shipment, recover it and return it to him before Shalera discovers his failure.",
+     "jobs": [
+      {
+       "title": "Track down the seized Spice shipment",
+       "skills": "Influence, Stealth, Ground Combat",
+       "dest": "Lothal (Two Players)",
+       "card": 109
+      },
+      {
+       "title": "Track down the seized Spice shipment",
+       "skills": "Knowledge, Piloting, Ship Combat",
+       "dest": "The Imperial Patrol (Two Players)",
+       "card": 110
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Nal Hutta",
+      "Spinward Core"
+     ],
+     "final": [
+      {
+       "title": "Infiltrate the Imperial impound facility and recover the shipment",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 111
+      },
+      {
+       "title": "Return the shipment to the smuggler",
+       "skills": "All Skills, Space Combat",
+       "dest": "Ring of Kafrene (All Players)",
+       "card": 112
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Ship Cost · Illegal Cargo"
+ },
+ {
+  "id": "jabba",
+  "name": "Only Jabba Would Be So Bold",
+  "stars": 2,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Jabba the Hutt is looking to expand the influence of his cartel into new markets, making a name for himself across the galaxy. He is looking for a worthy crew that can help him destroy some competition and share in his profits. This would guarantee a place in Jabba’s organization and set you up for life!",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Prove your loyalty to the Hutts",
+       "text": "Have Positive Hutt Reputation.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Make a name for yourselves as smugglers",
+       "text": "Deliver a combined total of 4 illegal cargo.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "1",
+       "title": "Gain Jabba's attention",
+       "text": "Encounter the Tatooine Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Scope out the competition",
+       "text": "Encounter the Ord Mantell Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Jabba says to make your move! You will need to work together to strike a blow against the competition, procure some desirable cargo and set up a network in the Black Market.",
+     "jobs": [
+      {
+       "title": "Disrupt Kessel smuggling operations",
+       "skills": "Knowledge, Strength, Ground Combat",
+       "dest": "Kessel (One Player)",
+       "card": 121
+      },
+      {
+       "title": "Disrupt Syndicate smuggling operations",
+       "skills": "Stealth, Tech, Ship Combat",
+       "dest": "The Syndicate Patrol (One Player)",
+       "card": 122
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Nal Hutta",
+      "Tatooine"
+     ],
+     "final": [
+      {
+       "title": "Commandeer a Pyke Cargo Convoy",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 123
+      },
+      {
+       "title": "Carve out a place for Jabba on the Ring of Kafrene",
+       "skills": "All Skills, Ground Combat",
+       "dest": "The Ring of Kafrene (Both Players)",
+       "card": 124
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Jabba the Hutt is looking to expand the influence of his cartel into new markets, making a name for himself across the galaxy. He is looking for a worthy crew that can help him destroy some competition and share in his profits. This would guarantee a place in Jabba’s organization and set you up for life!",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Prove your loyalty to the Hutts",
+       "text": "Have Positive Hutt Reputation.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Make a name for yourselves as smugglers",
+       "text": "Deliver a combined total of 5 illegal cargo.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "1",
+       "title": "Gain Jabba's attention",
+       "text": "Encounter the Tatooine Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Scope out the competition",
+       "text": "Encounter the Ord Mantell Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Jabba says to make your move! You will need to work together to strike a blow against the competition, procure some desirable cargo and set up a network in the Black Market.",
+     "jobs": [
+      {
+       "title": "Disrupt Kessel smuggling operations",
+       "skills": "Knowledge, Strength, Ground Combat",
+       "dest": "Kessel (One Player)",
+       "card": 125
+      },
+      {
+       "title": "Disrupt Syndicate smuggling operations",
+       "skills": "Stealth, Tech, Ship Combat",
+       "dest": "The Syndicate Patrol (Two Players)",
+       "card": 126
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Nal Hutta",
+      "Tatooine"
+     ],
+     "final": [
+      {
+       "title": "Commandeer a Pyke Cargo Convoy",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 127
+      },
+      {
+       "title": "Carve out a place for Jabba on the Ring of Kafrene",
+       "skills": "All Skills, Ground Combat",
+       "dest": "The Ring of Kafrene (All Players)",
+       "card": 128
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Jabba the Hutt is looking to expand the influence of his cartel into new markets, making a name for himself across the galaxy. He is looking for a worthy crew that can help him destroy some competition and share in his profits. This would guarantee a place in Jabba’s organization and set you up for life!",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Prove your loyalty to the Hutts",
+       "text": "Have Positive Hutt Reputation.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Make a name for yourselves as smugglers",
+       "text": "Deliver a combined total of 6 illegal cargo.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Gain Jabba's attention",
+       "text": "Encounter the Tatooine Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Scope out the competition",
+       "text": "Encounter the Ord Mantell Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Jabba says to make your move! You will need to work together to strike a blow against the competition, procure some desirable cargo and set up a network in the Black Market.",
+     "jobs": [
+      {
+       "title": "Disrupt Kessel smuggling operations",
+       "skills": "Knowledge, Strength, Ground Combat",
+       "dest": "Kessel (Two Players)",
+       "card": 129
+      },
+      {
+       "title": "Disrupt Syndicate smuggling operations",
+       "skills": "Stealth, Tech, Ship Combat",
+       "dest": "The Syndicate Patrol (Two Players)",
+       "card": 130
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Nal Hutta",
+      "Tatooine"
+     ],
+     "final": [
+      {
+       "title": "Commandeer a Pyke Cargo Convoy",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 131
+      },
+      {
+       "title": "Carve out a place for Jabba on the Ring of Kafrene",
+       "skills": "All Skills, Ground Combat",
+       "dest": "The Ring of Kafrene (All Players)",
+       "card": 132
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Hutt Reputation · Illegal Cargo"
+ },
+ {
+  "id": "maniac",
+  "name": "The Maniac’s Menagerie",
+  "stars": 3,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Malakili boasts the ability to deliver any beast to any client, if that client has enough credits. His latest venture has him looking for a crew that can handle themselves to help him capture and deliver some high risk targets to a palace on Tatooine.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Gather the necessary equipment",
+       "text": "Have a combined total of 4 gear and/or mods.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "dash",
+       "title": "Hone your combat skills",
+       "text": "Win a combined total of 5 ground combats.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "1",
+       "title": "Survey other captive beasts",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Contact slavers to learn about containment",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Malakili informs you that your target is a genetically modified Nexu that was bred by the Black Sun. You’ll need to determine its location, retrieve it from the breeding facility and deliver it to the spaceport in Mos Eisley on Tatooine.",
+     "jobs": [
+      {
+       "title": "Find the location of the secret Black Sun facility",
+       "skills": "Strength, Stealth, Ground Combat",
+       "dest": "Nal Hutta (One Player)",
+       "card": 141
+      },
+      {
+       "title": "Find the location of the secret Black Sun facility",
+       "skills": "Piloting, Tech, Space Combat",
+       "dest": "The Syndicate Patrol (One Player)",
+       "card": 142
+      }
+     ],
+     "markers": [
+      "Spinward Core",
+      "Takodana",
+      "Naboo"
+     ],
+     "final": [
+      {
+       "title": "Retrieve the Nexu from the breeding facility",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 143
+      },
+      {
+       "title": "Deliver the Nexu to Malakili on Tatooine",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Tatooine (Both Players)",
+       "card": 144
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Malakili boasts the ability to deliver any beast to any client, if that client has enough credits. His latest venture has him looking for a crew that can handle themselves to help him capture and deliver some high risk targets to a palace on Tatooine.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Gather the necessary equipment",
+       "text": "Have a combined total of 6 gear and/or mods.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "dash",
+       "title": "Hone your combat skills",
+       "text": "Win a combined total of 6 ground combats.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Survey other captive beasts",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Contact slavers to learn about containment",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Malakili informs you that your target is a genetically modified Nexu that was bred by the Black Sun. You’ll need to determine its location, retrieve it from the breeding facility and deliver it to the spaceport in Mos Eisley on Tatooine.",
+     "jobs": [
+      {
+       "title": "Find the location of the secret Black Sun facility",
+       "skills": "Strength, Stealth, Ground Combat",
+       "dest": "Nal Hutta (Two Players)",
+       "card": 145
+      },
+      {
+       "title": "Find the location of the secret Black Sun facility",
+       "skills": "Piloting, Tech, Space Combat",
+       "dest": "The Syndicate Patrol (One Player)",
+       "card": 146
+      }
+     ],
+     "markers": [
+      "Spinward Core",
+      "Takodana",
+      "Naboo"
+     ],
+     "final": [
+      {
+       "title": "Retrieve the Nexu from the breeding facility",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 147
+      },
+      {
+       "title": "Deliver the Nexu to Malakili on Tatooine",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Tatooine (All Players)",
+       "card": 148
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Malakili boasts the ability to deliver any beast to any client, if that client has enough credits. His latest venture has him looking for a crew that can handle themselves to help him capture and deliver some high risk targets to a palace on Tatooine.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Gather the necessary equipment",
+       "text": "Have a combined total of 7 gear and/or mods.",
+       "who": "Any Player",
+       "slots": 7
+      },
+      {
+       "icon": "dash",
+       "title": "Hone your combat skills",
+       "text": "Win a combined total of 8 ground combats.",
+       "who": "Any Player",
+       "slots": 8
+      },
+      {
+       "icon": "1",
+       "title": "Survey other captive beasts",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Contact slavers to learn about containment",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Malakili informs you that your target is a genetically modified Nexu that was bred by the Black Sun. You’ll need to determine its location, retrieve it from the breeding facility and deliver it to the spaceport in Mos Eisley on Tatooine.",
+     "jobs": [
+      {
+       "title": "Find the location of the secret Black Sun facility",
+       "skills": "Strength, Stealth, Ground Combat",
+       "dest": "Nal Hutta (Two Players)",
+       "card": 149
+      },
+      {
+       "title": "Find the location of the secret Black Sun facility",
+       "skills": "Piloting, Tech, Space Combat",
+       "dest": "The Syndicate Patrol (Two Players)",
+       "card": 150
+      }
+     ],
+     "markers": [
+      "Spinward Core",
+      "Takodana",
+      "Naboo"
+     ],
+     "final": [
+      {
+       "title": "Retrieve the Nexu from the breeding facility",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 151
+      },
+      {
+       "title": "Deliver the Nexu to Malakili on Tatooine",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Tatooine (All Players)",
+       "card": 152
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Gear/Mods · Ground Combats"
+ },
+ {
+  "id": "valarian",
+  "name": "Settling a Score with a Hutt",
+  "stars": 4,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Valarian, the Whiphid leader of a growing cartel on Tatooine, has a score to settle with Jabba the Hutt. To put an end to the constant struggle for dominance of the planet, Valarian has set her sights on disrupting his operations by convincing many of those loyal to Jabba to see things her way.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Assemble a crew large enough for the job",
+       "text": "Have a combined total of 4 crew members.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "dash",
+       "title": "Remove some competition",
+       "text": "Collect a reward from 5 bounties.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "1",
+       "title": "Stir up dissension among the Hutt council",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Enlist the support of Jabba's off-world rivals",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Valarian’s message says that it’s go time! You need to create supply train issues for Jabba’s enterprise, create a false summons for Jabba to appear before the Hutt Council and then go for the heart of his empire by hitting Jabba’s Palace itself. Once Jabba’s Palace is yours, no one can stand in your way!",
+     "jobs": [
+      {
+       "title": "Create supply train issues for Jabba's Enterprise",
+       "skills": "Influence, Tactics, Ground Combat",
+       "dest": "Cantonica (One Player)",
+       "card": 161
+      },
+      {
+       "title": "Create supply train issues for Jabba's Enterprise",
+       "skills": "Piloting, Stealth, Ship Combat",
+       "dest": "The Hutt Patrol (One Player)",
+       "card": 162
+      }
+     ],
+     "markers": [
+      "Trailing Core",
+      "Takodana",
+      "The Ring of Kafrene"
+     ],
+     "final": [
+      {
+       "title": "Lure Jabba off Tatooine with a false summons from the Hutt council",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 163
+      },
+      {
+       "title": "Hit Jabba’s Palace while he is away",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Tatooine (Both Players)",
+       "card": 164
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Valarian, the Whiphid leader of a growing cartel on Tatooine, has a score to settle with Jabba the Hutt. To put an end to the constant struggle for dominance of the planet, Valarian has set her sights on disrupting his operations by convincing many of those loyal to Jabba to see things her way.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Assemble a crew large enough for the job",
+       "text": "Have a combined total of 6 crew members.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "dash",
+       "title": "Remove some competition",
+       "text": "Collect a reward from 6 bounties.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Stir up dissension among the Hutt council",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Enlist the support of Jabba's off-world rivals",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Valarian’s message says that it’s go time! You need to create supply train issues for Jabba’s enterprise, create a false summons for Jabba to appear before the Hutt Council and then go for the heart of his empire by hitting Jabba’s Palace itself. Once Jabba’s Palace is yours, no one can stand in your way!",
+     "jobs": [
+      {
+       "title": "Create supply train issues for Jabba's Enterprise",
+       "skills": "Influence, Tactics, Ground Combat",
+       "dest": "Cantonica (One Player)",
+       "card": 165
+      },
+      {
+       "title": "Create supply train issues for Jabba's Enterprise",
+       "skills": "Piloting, Stealth, Ship Combat",
+       "dest": "The Hutt Patrol (Two Players)",
+       "card": 166
+      }
+     ],
+     "markers": [
+      "Trailing Core",
+      "Takodana",
+      "The Ring of Kafrene"
+     ],
+     "final": [
+      {
+       "title": "Lure Jabba off Tatooine with a false summons from the Hutt council",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 167
+      },
+      {
+       "title": "Hit Jabba’s Palace while he is away",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Tatooine (All Players)",
+       "card": 168
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Valarian, the Whiphid leader of a growing cartel on Tatooine, has a score to settle with Jabba the Hutt. To put an end to the constant struggle for dominance of the planet, Valarian has set her sights on disrupting his operations by convincing many of those loyal to Jabba to see things her way.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Assemble a crew large enough for the job",
+       "text": "Have a combined total of 6 crew members that have two skills.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "dash",
+       "title": "Remove some competition",
+       "text": "Collect a reward from 6 bounties.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Stir up dissension among the Hutt council",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Enlist the support of Jabba's off-world rivals",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Valarian’s message says that it’s go time! You need to create supply train issues for Jabba’s enterprise, create a false summons for Jabba to appear before the Hutt Council and then go for the heart of his empire by hitting Jabba’s Palace itself. Once Jabba’s Palace is yours, no one can stand in your way!",
+     "jobs": [
+      {
+       "title": "Create supply train issues for Jabba's Enterprise",
+       "skills": "Influence, Tactics, Ground Combat",
+       "dest": "Cantonica (Two Players)",
+       "card": 169
+      },
+      {
+       "title": "Create supply train issues for Jabba's Enterprise",
+       "skills": "Piloting, Stealth, Ship Combat",
+       "dest": "The Hutt Patrol (Two Players)",
+       "card": 170
+      }
+     ],
+     "markers": [
+      "Trailing Core",
+      "Takodana",
+      "The Ring of Kafrene"
+     ],
+     "final": [
+      {
+       "title": "Lure Jabba off Tatooine with a false summons from the Hutt council",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 171
+      },
+      {
+       "title": "Hit Jabba’s Palace while he is away",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Tatooine (All Players)",
+       "card": 172
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Crew · Bounties"
+ },
+ {
+  "id": "ryloth",
+  "name": "Strangling the Ryloth Rebellion",
+  "stars": 1,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Governor Wilhuff Tarkin has been tasked with putting down the Rebel uprising on Ryloth. Twi'lek freedom fighters are being supported and supplied from a mysterious benefactor. The crew that gets rid of them could retire comfortably on the reward.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Prove your loyalty to the Empire",
+       "text": "Have Positive Imperial Reputation.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Plant an informant on Ryloth",
+       "text": "Eliminate a crew (remove from game) that has 2 skills on Ryloth.",
+       "who": "Any Player",
+       "slots": 1
+      },
+      {
+       "icon": "1",
+       "title": "Demonstrate your usefulness to the Empire",
+       "text": "Encounter the Lothal Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Work as a double agent on Mon Calamari to gain the trust of the Rebels",
+       "text": "Encounter the Mon Calamari Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Tarkin contacts your crew with a lead about the source of the Rebel support. You’ll need to follow up on the lead and then follow the trail as far as it goes to eliminate the Rebel cell supporting the uprising on Ryloth.",
+     "jobs": [
+      {
+       "title": "Follow up on a lead about the source of Rebel support",
+       "skills": "Stealth, Tech, Ground Combat",
+       "dest": "The Trailing Core (One Player)",
+       "card": 181
+      },
+      {
+       "title": "Follow up on a lead about the source of Rebel support",
+       "skills": "Piloting, Influence, Ship Combat",
+       "dest": "The Rebel Patrol (One Player)",
+       "card": 182
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Nal Hutta",
+      "Ryloth"
+     ],
+     "final": [
+      {
+       "title": "Intercept Rebel Supplies",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 183
+      },
+      {
+       "title": "Destroy the cell supplying the Rebels",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Takodana (Both Players)",
+       "card": 184
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Governor Wilhuff Tarkin has been tasked with putting down the Rebel uprising on Ryloth. Twi'lek freedom fighters are being supported and supplied from a mysterious benefactor. The crew that gets rid of them could retire comfortably on the reward.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Prove your loyalty to the Empire",
+       "text": "Have Positive Imperial Reputation.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Plant an informant on Ryloth",
+       "text": "Eliminate a crew (remove from game) that has 2 skills on Ryloth.",
+       "who": "Any Player",
+       "slots": 1
+      },
+      {
+       "icon": "1",
+       "title": "Demonstrate your usefulness to the Empire",
+       "text": "Encounter the Lothal Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Work as a double agent on Mon Calamari to gain the trust of the Rebels",
+       "text": "Encounter the Mon Calamari Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Tarkin contacts your crew with a lead about the source of the Rebel support. You’ll need to follow up on the lead and then follow the trail as far as it goes to eliminate the Rebel cell supporting the uprising on Ryloth.",
+     "jobs": [
+      {
+       "title": "Follow up on a lead about the source of Rebel support",
+       "skills": "Stealth, Tech, Ground Combat",
+       "dest": "The Trailing Core (One Player)",
+       "card": 185
+      },
+      {
+       "title": "Follow up on a lead about the source of Rebel support",
+       "skills": "Piloting, Influence, Ship Combat",
+       "dest": "The Rebel Patrol (Two Players)",
+       "card": 186
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Nal Hutta",
+      "Ryloth"
+     ],
+     "final": [
+      {
+       "title": "Intercept Rebel Supplies",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 187
+      },
+      {
+       "title": "Destroy the cell supplying the Rebels",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Takodana (All Players)",
+       "card": 188
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Governor Wilhuff Tarkin has been tasked with putting down the Rebel uprising on Ryloth. Twi'lek freedom fighters are being supported and supplied from a mysterious benefactor. The crew that gets rid of them could retire comfortably on the reward.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Prove your loyalty to the Empire",
+       "text": "Have Positive Imperial Reputation.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Plant an informant on Ryloth",
+       "text": "Eliminate a crew (remove from game) that has 2 skills on Ryloth.",
+       "who": "Any Player",
+       "slots": 1
+      },
+      {
+       "icon": "1",
+       "title": "Demonstrate your usefulness to the Empire",
+       "text": "Encounter the Lothal Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Work as a double agent on Mon Calamari to gain the trust of the Rebels",
+       "text": "Encounter the Mon Calamari Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Tarkin contacts your crew with a lead about the source of the Rebel support. You’ll need to follow up on the lead and then follow the trail as far as it goes to eliminate the Rebel cell supporting the uprising on Ryloth.",
+     "jobs": [
+      {
+       "title": "Follow up on a lead about the source of Rebel support",
+       "skills": "Stealth, Tech, Ground Combat",
+       "dest": "The Trailing Core (Two Players)",
+       "card": 189
+      },
+      {
+       "title": "Follow up on a lead about the source of Rebel support",
+       "skills": "Piloting, Influence, Ship Combat",
+       "dest": "The Rebel Patrol (Two Players)",
+       "card": 190
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Nal Hutta",
+      "Ryloth"
+     ],
+     "final": [
+      {
+       "title": "Intercept Rebel Supplies",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 191
+      },
+      {
+       "title": "Destroy the cell supplying the Rebels",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Takodana (All Players)",
+       "card": 192
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Imperial Reputation · Crew (2 Skills)"
+ },
+ {
+  "id": "lothal",
+  "name": "Stamping Out a Rebel Cell on Lothal",
+  "stars": 2,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Agent Ulrich Trask of the ISB has received reports of a Rebel incursion on Lothal. He is assembling a team to infiltrate Governor Tarkin's ranks to root out the Rebel sympathizers without Tarkin knowing, intending to receive the glory for himself. The team that assists will be greatly rewarded.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Assemble a crew large enough for the job",
+       "text": "Have a combined total of 4 crew members.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "dash",
+       "title": "Gain notoriety as a Bounty Hunter",
+       "text": "Collect a reward from a bounty for 2 contracts with Strength 5 or higher.",
+       "who": "Any Player",
+       "slots": 2
+      },
+      {
+       "icon": "1",
+       "title": "Demonstrate your usefulness to the ISB",
+       "text": "Encounter the Naboo Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Establish a reputation with the criminal underworld",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Agent Trask is ready to move on Lothal. He needs your team to obtain Imperial communication records to identify the Rebel Cell. Once identified, you’ll need to create a distraction to lure Tarkin off of Lothal before uncovering and eliminating the cell.",
+     "jobs": [
+      {
+       "title": "Obtain Imperial communication records from an ISB Office",
+       "skills": "Strength, Ground Combat, Knowledge",
+       "dest": "The Spinward Core (One Player)",
+       "card": 201
+      },
+      {
+       "title": "Obtain Imperial Communication records from a reconnaissance ship",
+       "skills": "Stealth, Ship Combat, Tech",
+       "dest": "The Imperial Patrol (One Player)",
+       "card": 202
+      }
+     ],
+     "markers": [
+      "Kessel",
+      "Tatooine",
+      "Cantonica"
+     ],
+     "final": [
+      {
+       "title": "Create distraction to Lure Tarkin off world",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 203
+      },
+      {
+       "title": "Uncover the Rebel Cell before Tarkin Returns",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Lothal (Both Players)",
+       "card": 204
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Agent Ulrich Trask of the ISB has received reports of a Rebel incursion on Lothal. He is assembling a team to infiltrate Governor Tarkin's ranks to root out the Rebel sympathizers without Tarkin knowing, intending to receive the glory for himself. The team that assists will be greatly rewarded.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Assemble a crew large enough for the job",
+       "text": "Have a combined total of 6 crew members.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "dash",
+       "title": "Gain notoriety as a Bounty Hunter",
+       "text": "Collect a reward from a bounty for 4 contracts with Strength 5 or higher.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "1",
+       "title": "Demonstrate your usefulness to the ISB",
+       "text": "Encounter the Naboo Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Establish a reputation with the criminal underworld",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Agent Trask is ready to move on Lothal. He needs your team to obtain Imperial communication records to identify the Rebel Cell. Once identified, you’ll need to create a distraction to lure Tarkin off of Lothal before uncovering and eliminating the cell.",
+     "jobs": [
+      {
+       "title": "Obtain Imperial communication records from an ISB Office",
+       "skills": "Strength, Ground Combat, Knowledge",
+       "dest": "The Spinward Core (One Player)",
+       "card": 205
+      },
+      {
+       "title": "Obtain Imperial Communication records from a reconnaissance ship",
+       "skills": "Stealth, Ship Combat, Tech",
+       "dest": "The Imperial Patrol (Two Players)",
+       "card": 206
+      }
+     ],
+     "markers": [
+      "Kessel",
+      "Tatooine",
+      "Cantonica"
+     ],
+     "final": [
+      {
+       "title": "Create distraction to Lure Tarkin off world",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 207
+      },
+      {
+       "title": "Uncover the Rebel Cell before Tarkin Returns",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Lothal (All Players)",
+       "card": 208
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Agent Ulrich Trask of the ISB has received reports of a Rebel incursion on Lothal. He is assembling a team to infiltrate Governor Tarkin's ranks to root out the Rebel sympathizers without Tarkin knowing, intending to receive the glory for himself. The team that assists will be greatly rewarded.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Assemble a crew large enough for the job",
+       "text": "Have a combined total of 7 crew members.",
+       "who": "Any Player",
+       "slots": 7
+      },
+      {
+       "icon": "dash",
+       "title": "Gain notoriety as a Bounty Hunter",
+       "text": "Collect a reward from a bounty for 6 contracts with Strength 5 or higher.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Demonstrate your usefulness to the ISB",
+       "text": "Encounter the Naboo Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Establish a reputation with the criminal underworld",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Agent Trask is ready to move on Lothal. He needs your team to obtain Imperial communication records to identify the Rebel Cell. Once identified, you’ll need to create a distraction to lure Tarkin off of Lothal before uncovering and eliminating the cell.",
+     "jobs": [
+      {
+       "title": "Obtain Imperial communication records from an ISB Office",
+       "skills": "Strength, Ground Combat, Knowledge",
+       "dest": "The Spinward Core (Two Players)",
+       "card": 209
+      },
+      {
+       "title": "Obtain Imperial Communication records from a reconnaissance ship",
+       "skills": "Stealth, Ship Combat, Tech",
+       "dest": "The Imperial Patrol (Two Players)",
+       "card": 210
+      }
+     ],
+     "markers": [
+      "Kessel",
+      "Tatooine",
+      "Cantonica"
+     ],
+     "final": [
+      {
+       "title": "Create distraction to Lure Tarkin off world",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 211
+      },
+      {
+       "title": "Uncover the Rebel Cell before Tarkin Returns",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Lothal (All Players)",
+       "card": 212
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Crew · Bounties"
+ },
+ {
+  "id": "kyber",
+  "name": "A New Source of Kyber",
+  "stars": 3,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Director Orson Krennic is overseeing a secret Imperial project that requires a large amount of Kyber crystals. He is looking for a team to follow up on a lead and, should the lead prove true, procure the rumored crystals. The compensation for a reliable crew is impressive, as is the promised notoriety.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Have crew members who are well-connected",
+       "text": "Have a total of 3 crew members with knowledge and/or influence.",
+       "who": "Any Player",
+       "slots": 3
+      },
+      {
+       "icon": "dash",
+       "title": "Prove your usefulness and versatility",
+       "text": "Complete a combined total of 4 jobs.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "1",
+       "title": "Gather information from Imperial informants",
+       "text": "Encounter the Naboo Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Scour the stars for word of the Kyber crystals",
+       "text": "Encounter a Navpoint Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " The Guardians of the Whills are scrambling defenses and Krennic has accelerated the timetable. You must recover both pieces of the temple entrance key, have it rebuilt and use it to access the temple and the Kyber.",
+     "jobs": [
+      {
+       "title": "Recover a piece of the temple key",
+       "skills": "",
+       "dest": "Ryloth (One Player)",
+       "card": 221
+      },
+      {
+       "title": "Recover a piece of the temple key",
+       "skills": "",
+       "dest": "The Syndicate Patrol (One Player)",
+       "card": 222
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Tatooine",
+      "Spinward Core"
+     ],
+     "final": [
+      {
+       "title": "Have whatever is left of the keys rebuilt by a master technician",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 223
+      },
+      {
+       "title": "Access the temple and recover the Kyber crystals",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Takodana (Both Players)",
+       "card": 224
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Director Orson Krennic is overseeing a secret Imperial project that requires a large amount of Kyber crystals. He is looking for a team to follow up on a lead and, should the lead prove true, procure the rumored crystals. The compensation for a reliable crew is impressive, as is the promised notoriety.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Have crew members who are well-connected",
+       "text": "Have a total of 4 crew members with knowledge and/or influence.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "dash",
+       "title": "Prove your usefulness and versatility",
+       "text": "Complete a combined total of 6 jobs.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Gather information from Imperial informants",
+       "text": "Encounter the Naboo Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Scour the stars for word of the Kyber crystals",
+       "text": "Encounter a Navpoint Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " The Guardians of the Whills are scrambling defenses and Krennic has accelerated the timetable. You must recover both pieces of the temple entrance key, have it rebuilt and use it to access the temple and the Kyber.",
+     "jobs": [
+      {
+       "title": "Recover a piece of the temple key",
+       "skills": "",
+       "dest": "Ryloth (Two Players)",
+       "card": 225
+      },
+      {
+       "title": "Recover a piece of the temple key",
+       "skills": "",
+       "dest": "The Syndicate Patrol (One Player)",
+       "card": 226
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Tatooine",
+      "Spinward Core"
+     ],
+     "final": [
+      {
+       "title": "Have whatever is left of the keys rebuilt by a master technician",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 227
+      },
+      {
+       "title": "Access the temple and recover the Kyber crystals",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Takodana (All Players)",
+       "card": 228
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Director Orson Krennic is overseeing a secret Imperial project that requires a large amount of Kyber crystals. He is looking for a team to follow up on a lead and, should the lead prove true, procure the rumored crystals. The compensation for a reliable crew is impressive, as is the promised notoriety.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Have crew members who are well-connected",
+       "text": "Have a total of 5 crew members with knowledge and/or influence.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "dash",
+       "title": "Prove your usefulness and versatility",
+       "text": "Complete a combined total of 7 jobs.",
+       "who": "Any Player",
+       "slots": 7
+      },
+      {
+       "icon": "1",
+       "title": "Gather information from Imperial informants",
+       "text": "Encounter the Naboo Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Scour the stars for word of the Kyber crystals",
+       "text": "Encounter a Navpoint Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " The Guardians of the Whills are scrambling defenses and Krennic has accelerated the timetable. You must recover both pieces of the temple entrance key, have it rebuilt and use it to access the temple and the Kyber.",
+     "jobs": [
+      {
+       "title": "Recover a piece of the temple key",
+       "skills": "",
+       "dest": "Ryloth (Two Players)",
+       "card": 229
+      },
+      {
+       "title": "Recover a piece of the temple key",
+       "skills": "",
+       "dest": "The Syndicate Patrol (Two Players)",
+       "card": 230
+      }
+     ],
+     "markers": [
+      "Mon Calamari",
+      "Tatooine",
+      "Spinward Core"
+     ],
+     "final": [
+      {
+       "title": "Have whatever is left of the keys rebuilt by a master technician",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 231
+      },
+      {
+       "title": "Access the temple and recover the Kyber crystals",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Takodana (All Players)",
+       "card": 232
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Crew (Knowledge/Influence) · Jobs"
+ },
+ {
+  "id": "talon",
+  "name": "Ravages of the Steel Talon",
+  "stars": 4,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Admiral Conan Antonio Motti plans to lead an ambitious but unsanctioned attack on the Rebel shipyards at Mon Calamari. Without the direct support of the Imperial Navy, Motti is looking for a few good pilots to lay the groundwork for the assault and provide support.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Gather a highly decorated crew",
+       "text": "Have a combined total of 3 Orange (4 Pip) crew.",
+       "who": "Any Player",
+       "slots": 3
+      },
+      {
+       "icon": "dash",
+       "title": "Prove your ability as combat pilots",
+       "text": "Win a combined total of 4 space combats.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "1",
+       "title": "Gain intel on Mon Calamari",
+       "text": "Encounter the Mon Calamari Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Meet with underworld contacts",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Admiral Motti has mobilized his flagship in preparation for assaulting the Rebels on Mon Calamari. Your role will be to clear out nearby satellite garrisons and support the Steel Talon in its assault.",
+     "jobs": [
+      {
+       "title": "Clear out the Rebel garrison",
+       "skills": "",
+       "dest": "Ryloth (One Player)",
+       "card": 241
+      },
+      {
+       "title": "Clear out the Rebel garrison",
+       "skills": "",
+       "dest": "The Rebel Patrol (One Player)",
+       "card": 242
+      }
+     ],
+     "markers": [
+      "Naboo",
+      "Kessel",
+      "Cantonica"
+     ],
+     "final": [
+      {
+       "title": "Destroy the Rebel reinforcement convoy",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 243
+      },
+      {
+       "title": "Support the Steel Talon as it assaults Mon Calamari",
+       "skills": "All Skills, Space Combat",
+       "dest": "Mon Calamari (Both Players)",
+       "card": 244
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Admiral Conan Antonio Motti plans to lead an ambitious but unsanctioned attack on the Rebel shipyards at Mon Calamari. Without the direct support of the Imperial Navy, Motti is looking for a few good pilots to lay the groundwork for the assault and provide support.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Gather a highly decorated crew",
+       "text": "Have a combined total of 5 Orange (4 Pip) crew.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "dash",
+       "title": "Prove your ability as combat pilots",
+       "text": "Win a combined total of 5 space combats.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "1",
+       "title": "Gain intel on Mon Calamari",
+       "text": "Encounter the Mon Calamari Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Meet with underworld contacts",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Admiral Motti has mobilized his flagship in preparation for assaulting the Rebels on Mon Calamari. Your role will be to clear out nearby satellite garrisons and support the Steel Talon in its assault.",
+     "jobs": [
+      {
+       "title": "Clear out the Rebel garrison",
+       "skills": "",
+       "dest": "Ryloth (Two Players)",
+       "card": 245
+      },
+      {
+       "title": "Clear out the Rebel garrison",
+       "skills": "",
+       "dest": "The Rebel Patrol (One Player)",
+       "card": 246
+      }
+     ],
+     "markers": [
+      "Naboo",
+      "Kessel",
+      "Cantonica"
+     ],
+     "final": [
+      {
+       "title": "Destroy the Rebel reinforcement convoy",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 247
+      },
+      {
+       "title": "Support the Steel Talon as it assaults Mon Calamari",
+       "skills": "All Skills, Space Combat",
+       "dest": "Mon Calamari (All Players)",
+       "card": 248
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Admiral Conan Antonio Motti plans to lead an ambitious but unsanctioned attack on the Rebel shipyards at Mon Calamari. Without the direct support of the Imperial Navy, Motti is looking for a few good pilots to lay the groundwork for the assault and provide support.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Gather a highly decorated crew",
+       "text": "Have a combined total of 6 Orange (4 Pip) crew.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "dash",
+       "title": "Prove your ability as combat pilots",
+       "text": "Win a combined total of 7 space combats.",
+       "who": "Any Player",
+       "slots": 7
+      },
+      {
+       "icon": "1",
+       "title": "Gain intel on Mon Calamari",
+       "text": "Encounter the Mon Calamari Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Meet with underworld contacts",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Admiral Motti has mobilized his flagship in preparation for assaulting the Rebels on Mon Calamari. Your role will be to clear out nearby satellite garrisons and support the Steel Talon in its assault.",
+     "jobs": [
+      {
+       "title": "Clear out the Rebel garrison",
+       "skills": "",
+       "dest": "Ryloth (Two Players)",
+       "card": 249
+      },
+      {
+       "title": "Clear out the Rebel garrison",
+       "skills": "",
+       "dest": "The Rebel Patrol (Two Players)",
+       "card": 250
+      }
+     ],
+     "markers": [
+      "Naboo",
+      "Kessel",
+      "Cantonica"
+     ],
+     "final": [
+      {
+       "title": "Destroy the Rebel reinforcement convoy",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 251
+      },
+      {
+       "title": "Support the Steel Talon as it assaults Mon Calamari",
+       "skills": "All Skills, Space Combat",
+       "dest": "Mon Calamari (All Players)",
+       "card": 252
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Crew (Orange/4 Pip) · Space Combat"
+ },
+ {
+  "id": "hope",
+  "name": "The Rebellion’s Shining Hope",
+  "stars": 1,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Mon Mothma, the unofficial leader of the Rebellion, is working on outfitting a Corellian Corvette with a new technology that would be capable of causing damage to an important shipyard in the core. Mon Mothma is looking for a team that can help develop and deploy the ship.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Prove your loyalty to the Rebellion",
+       "text": "Have Positive Rebel Reputation.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Deliver an engineer to the project site on Mon Calamari",
+       "text": "Eliminate a crew (remove from game) that has either Knowledge and/or Tactics on Mon Calamari.",
+       "who": "Any Player",
+       "slots": 1
+      },
+      {
+       "icon": "1",
+       "title": "Assist the Rebel cause at Ryloth",
+       "text": "Encounter the Ryloth Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Scope out the black market on the Ring of Kafrene",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Mon Mothma makes contact to inform you that the ship needs a delivery of Chromium before it is complete, and then the ship will need an escort and someone to create a distraction at the Imperial shipyard.",
+     "jobs": [
+      {
+       "title": "Procure a shipment of Chromium",
+       "skills": "Knowledge, Influence, Ground Combat",
+       "dest": "Ord Mantell (One Player)",
+       "card": 261
+      },
+      {
+       "title": "Procure a shipment of Chromium",
+       "skills": "Stealth, Piloting, Ship Combat",
+       "dest": "The Hutt Patrol (One Player)",
+       "card": 262
+      }
+     ],
+     "markers": [
+      "Nal Hutta",
+      "Ryloth",
+      "The Ring of Kafrene"
+     ],
+     "final": [
+      {
+       "title": "Protect the Shining Hope",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 263
+      },
+      {
+       "title": "Sabotage the Imperial Shipyard defense network",
+       "skills": "All Skills, Ground Combat",
+       "dest": "The Trailing Core (Both Players)",
+       "card": 264
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Mon Mothma, the unofficial leader of the Rebellion, is working on outfitting a Corellian Corvette with a new technology that would be capable of causing damage to an important shipyard in the core. Mon Mothma is looking for a team that can help develop and deploy the ship.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Prove your loyalty to the Rebellion",
+       "text": "Have Positive Rebel Reputation.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Deliver an engineer to the project site on Mon Calamari",
+       "text": "Eliminate a crew (remove from game) that has either Knowledge and/or Tactics on Mon Calamari.",
+       "who": "Any Player",
+       "slots": 1
+      },
+      {
+       "icon": "1",
+       "title": "Assist the Rebel cause at Ryloth",
+       "text": "Encounter the Ryloth Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Scope out the black market on the Ring of Kafrene",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Mon Mothma makes contact to inform you that the ship needs a delivery of Chromium before it is complete, and then the ship will need an escort and someone to create a distraction at the Imperial shipyard.",
+     "jobs": [
+      {
+       "title": "Procure a shipment of Chromium",
+       "skills": "Knowledge, Influence, Ground Combat",
+       "dest": "Ord Mantell (Two Players)",
+       "card": 265
+      },
+      {
+       "title": "Procure a shipment of Chromium",
+       "skills": "Stealth, Piloting, Ship Combat",
+       "dest": "The Hutt Patrol (One Player)",
+       "card": 266
+      }
+     ],
+     "markers": [
+      "Nal Hutta",
+      "Ryloth",
+      "The Ring of Kafrene"
+     ],
+     "final": [
+      {
+       "title": "Protect the Shining Hope",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 267
+      },
+      {
+       "title": "Sabotage the Imperial Shipyard defense network",
+       "skills": "All Skills, Ground Combat",
+       "dest": "The Trailing Core (All Players)",
+       "card": 268
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Mon Mothma, the unofficial leader of the Rebellion, is working on outfitting a Corellian Corvette with a new technology that would be capable of causing damage to an important shipyard in the core. Mon Mothma is looking for a team that can help develop and deploy the ship.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Prove your loyalty to the Rebellion",
+       "text": "Have Positive Rebel Reputation.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Deliver an engineer to the project site on Mon Calamari",
+       "text": "Eliminate a crew (remove from game) that has either Knowledge and/or Tactics on Mon Calamari.",
+       "who": "Any Player",
+       "slots": 1
+      },
+      {
+       "icon": "1",
+       "title": "Assist the Rebel cause at Ryloth",
+       "text": "Encounter the Ryloth Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Scope out the black market on the Ring of Kafrene",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Mon Mothma makes contact to inform you that the ship needs a delivery of Chromium before it is complete, and then the ship will need an escort and someone to create a distraction at the Imperial shipyard.",
+     "jobs": [
+      {
+       "title": "Procure a shipment of Chromium",
+       "skills": "Knowledge, Influence, Ground Combat",
+       "dest": "Ord Mantell (Two Players)",
+       "card": 269
+      },
+      {
+       "title": "Procure a shipment of Chromium",
+       "skills": "Stealth, Piloting, Ship Combat",
+       "dest": "The Hutt Patrol (Two Players)",
+       "card": 270
+      }
+     ],
+     "markers": [
+      "Nal Hutta",
+      "Ryloth",
+      "The Ring of Kafrene"
+     ],
+     "final": [
+      {
+       "title": "Protect the Shining Hope",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 271
+      },
+      {
+       "title": "Sabotage the Imperial Shipyard defense network",
+       "skills": "All Skills, Ground Combat",
+       "dest": "The Trailing Core (All Players)",
+       "card": 272
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Rebel Reputation · Crew (Knowledge/Tactics)"
+ },
+ {
+  "id": "mole",
+  "name": "An Industrious Mole",
+  "stars": 2,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Vasp Vaspar is overseeing supply convoys for Rebel operations, but has lost many shipments due to pirates. He is convinced that the pirates are getting information from someone on the inside and is looking to hire some new pilots to help him put an end to the threat.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Procure an appropriate ship",
+       "text": "Have a ship with a base cost of at least 15,000 credits.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Investigate the shipping lanes",
+       "text": "Deliver a total of 6 cargo.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Establish new relationships with suppliers",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Investigate underworld contacts",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Vasp is going to use your crew as bait. He intends to spread the word about your next pickup and delivery in hopes that you will attract the interest of the suspected mole who can be lured into a final confrontation.",
+     "jobs": [
+      {
+       "title": "Pickup the supplies",
+       "skills": "",
+       "dest": "Ord Mantell (One Player)",
+       "card": 281
+      },
+      {
+       "title": "Pickup the supplies",
+       "skills": "",
+       "dest": "The Hutt Patrol (One Player)",
+       "card": 282
+      }
+     ],
+     "markers": [
+      "Ryloth",
+      "Tatooine",
+      "Trailing Core"
+     ],
+     "final": [
+      {
+       "title": "Attract and defeat the pirates",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 283
+      },
+      {
+       "title": "Root out the mole and bring them to justice",
+       "skills": "All Skills, Space Combat",
+       "dest": "Lothal (Both Players)",
+       "card": 284
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Vasp Vaspar is overseeing supply convoys for Rebel operations, but has lost many shipments due to pirates. He is convinced that the pirates are getting information from someone on the inside and is looking to hire some new pilots to help him put an end to the threat.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Procure an appropriate ship",
+       "text": "Have a ship with a base cost of at least 15,000 credits.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Investigate the shipping lanes",
+       "text": "Deliver a total of 7 cargo.",
+       "who": "Any Player",
+       "slots": 7
+      },
+      {
+       "icon": "1",
+       "title": "Establish new relationships with suppliers",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Investigate underworld contacts",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Vasp is going to use your crew as bait. He intends to spread the word about your next pickup and delivery in hopes that you will attract the interest of the suspected mole who can be lured into a final confrontation.",
+     "jobs": [
+      {
+       "title": "Pickup the supplies",
+       "skills": "",
+       "dest": "Ord Mantell (One Player)",
+       "card": 285
+      },
+      {
+       "title": "Pickup the supplies",
+       "skills": "",
+       "dest": "The Hutt Patrol (Two Players)",
+       "card": 286
+      }
+     ],
+     "markers": [
+      "Ryloth",
+      "Tatooine",
+      "Trailing Core"
+     ],
+     "final": [
+      {
+       "title": "Attract and defeat the pirates",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 287
+      },
+      {
+       "title": "Root out the mole and bring them to justice",
+       "skills": "All Skills, Space Combat",
+       "dest": "Lothal (All Players)",
+       "card": 288
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Vasp Vaspar is overseeing supply convoys for Rebel operations, but has lost many shipments due to pirates. He is convinced that the pirates are getting information from someone on the inside and is looking to hire some new pilots to help him put an end to the threat.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Procure an appropriate ship",
+       "text": "Have a ship with a base cost of at least 15,000 credits.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Investigate the shipping lanes",
+       "text": "Deliver a total of 8 cargo.",
+       "who": "Any Player",
+       "slots": 8
+      },
+      {
+       "icon": "1",
+       "title": "Establish new relationships with suppliers",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Investigate underworld contacts",
+       "text": "Encounter the Ring of Kafrene Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Vasp is going to use your crew as bait. He intends to spread the word about your next pickup and delivery in hopes that you will attract the interest of the suspected mole who can be lured into a final confrontation.",
+     "jobs": [
+      {
+       "title": "Pickup the supplies",
+       "skills": "",
+       "dest": "Ord Mantell (Two Players)",
+       "card": 289
+      },
+      {
+       "title": "Pickup the supplies",
+       "skills": "",
+       "dest": "The Hutt Patrol (Two Players)",
+       "card": 290
+      }
+     ],
+     "markers": [
+      "Ryloth",
+      "Tatooine",
+      "Trailing Core"
+     ],
+     "final": [
+      {
+       "title": "Attract and defeat the pirates",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 291
+      },
+      {
+       "title": "Root out the mole and bring them to justice",
+       "skills": "All Skills, Space Combat",
+       "dest": "Lothal (All Players)",
+       "card": 292
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Ship Cost · Cargo"
+ },
+ {
+  "id": "naboo",
+  "name": "A Consuming Light on Naboo",
+  "stars": 3,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Arane Oreida, the Zabrak leader of a partisan Rebel extremist group wants the Rebel Alliance's modified flagship, The Shining Hope, for herself, and plans to use it to do some real damage to the Empire. She needs a specialized team to help claim the ship and redirect Rebel resources.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Outfit yourself properly",
+       "text": "Have a combined worth (all players' ships, gear and mods) of at least 60,000 credits.",
+       "who": "All Players",
+       "slots": 1
+      },
+      {
+       "icon": "dash",
+       "title": "Gain the attention of The Partisans",
+       "text": "Win a combined total of 6 combats.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Make contact with a Partisan recruiter",
+       "text": "Encounter the Takodana Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Run reconnaissance of the project site on Mon Calamari",
+       "text": "Encounter the Mon Calamari Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Arane informs you that the Rebellion’s special project is complete and ready for the taking! You’ll need to create a distraction, steal the modified Corellian Corvette, and then escort it to Naboo where the Partisan crew can decimate the capital city of Theed.",
+     "jobs": [
+      {
+       "title": "Plant false intel to draw the Shining Hope out",
+       "skills": "Ground Combat, Tactics, Stealth",
+       "dest": "Ryloth (One Player)",
+       "card": 301
+      },
+      {
+       "title": "Plant false intel to draw the Shining Hope out",
+       "skills": "Ship Combat, Piloting, Tech",
+       "dest": "The Rebel Patrol (One Player)",
+       "card": 302
+      }
+     ],
+     "markers": [
+      "The Spinward Core",
+      "Tatooine",
+      "Nal Hutta"
+     ],
+     "final": [
+      {
+       "title": "Steal the Shining Hope",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 303
+      },
+      {
+       "title": "Unleash the Shining Hope against Naboo",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Naboo (Both Players)",
+       "card": 304
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Arane Oreida, the Zabrak leader of a partisan Rebel extremist group wants the Rebel Alliance's modified flagship, The Shining Hope, for herself, and plans to use it to do some real damage to the Empire. She needs a specialized team to help claim the ship and redirect Rebel resources.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Outfit yourself properly",
+       "text": "Have a combined worth (all players' ships, gear and mods) of at least 90,000 credits.",
+       "who": "All Players",
+       "slots": 1
+      },
+      {
+       "icon": "dash",
+       "title": "Gain the attention of The Partisans",
+       "text": "Win a combined total of 7 combats.",
+       "who": "Any Player",
+       "slots": 7
+      },
+      {
+       "icon": "1",
+       "title": "Make contact with a Partisan recruiter",
+       "text": "Encounter the Takodana Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Run reconnaissance of the project site on Mon Calamari",
+       "text": "Encounter the Mon Calamari Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Arane informs you that the Rebellion’s special project is complete and ready for the taking! You’ll need to create a distraction, steal the modified Corellian Corvette, and then escort it to Naboo where the Partisan crew can decimate the capital city of Theed.",
+     "jobs": [
+      {
+       "title": "Plant false intel to draw the Shining Hope out",
+       "skills": "Ground Combat, Tactics, Stealth",
+       "dest": "Ryloth (Two Players)",
+       "card": 305
+      },
+      {
+       "title": "Plant false intel to draw the Shining Hope out",
+       "skills": "Ship Combat, Piloting, Tech",
+       "dest": "The Rebel Patrol (One Player)",
+       "card": 306
+      }
+     ],
+     "markers": [
+      "The Spinward Core",
+      "Tatooine",
+      "Nal Hutta"
+     ],
+     "final": [
+      {
+       "title": "Steal the Shining Hope",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 307
+      },
+      {
+       "title": "Unleash the Shining Hope against Naboo",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Naboo (All Players)",
+       "card": 308
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Arane Oreida, the Zabrak leader of a partisan Rebel extremist group wants the Rebel Alliance's modified flagship, The Shining Hope, for herself, and plans to use it to do some real damage to the Empire. She needs a specialized team to help claim the ship and redirect Rebel resources.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Outfit yourself properly",
+       "text": "Have a combined worth (all players' ships, gear and mods) of at least 60,000 credits.",
+       "who": "All Players",
+       "slots": 1,
+       "note": "Printed as 60,000, although the 3-player sheet asks for 90,000."
+      },
+      {
+       "icon": "dash",
+       "title": "Gain the attention of The Partisans",
+       "text": "Win a combined total of 6 combats.",
+       "who": "Any Player",
+       "slots": 8,
+       "note": "The printed text says 6, but the sheet has 8 circles."
+      },
+      {
+       "icon": "1",
+       "title": "Make contact with a Partisan recruiter",
+       "text": "Encounter the Takodana Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Run reconnaissance of the project site on Mon Calamari",
+       "text": "Encounter the Mon Calamari Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Arane informs you that the Rebellion’s special project is complete and ready for the taking! You’ll need to create a distraction, steal the modified Corellian Corvette, and then escort it to Naboo where the Partisan crew can decimate the capital city of Theed.",
+     "jobs": [
+      {
+       "title": "Plant false intel to draw the Shining Hope out",
+       "skills": "Ground Combat, Tactics, Stealth",
+       "dest": "Ryloth (Two Players)",
+       "card": 309
+      },
+      {
+       "title": "Plant false intel to draw the Shining Hope out",
+       "skills": "Ship Combat, Piloting, Tech",
+       "dest": "The Rebel Patrol (Two Players)",
+       "card": 310
+      }
+     ],
+     "markers": [
+      "The Spinward Core",
+      "Tatooine",
+      "Nal Hutta"
+     ],
+     "final": [
+      {
+       "title": "Steal the Shining Hope",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 311
+      },
+      {
+       "title": "Unleash the Shining Hope against Naboo",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Naboo (All Players)",
+       "card": 312
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Combined Worth · Ground/Space Combats"
+ },
+ {
+  "id": "fulcrum",
+  "name": "Fulcrum and Lever",
+  "stars": 4,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Bail Organa’s newest Fulcrum agent has indicated a large-scale Imperial operation on the Emperor’s home world of Naboo. Imperial scientists and officers alike have begun to assemble and are under the leadership of a team of chemical engineers. Organa needs a team to investigate and, if needed, disrupt the project.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Assemble a skilled squad to disrupt the operation",
+       "text": "Have a combined total of 4 crew that have 2 skills.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "inf",
+       "title": "Outfit yourselves with the proper gear",
+       "text": "Have gear totaling at least 10,000 credits.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "1",
+       "title": "Make contact with the Rebel Alliance",
+       "text": "Encounter the Ryloth Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Do recon work on Naboo",
+       "text": "Encounter the Naboo Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Organa supplies you with the location of an Imperial scientist and Imperial officer who have yet to join the project on Naboo. You must interrogate them to learn how to infiltrate and disrupt the project.",
+     "jobs": [
+      {
+       "title": "Locate and interrogate the Imperial scientist",
+       "skills": "",
+       "dest": "Cantonica (One Player)",
+       "card": 321
+      },
+      {
+       "title": "Locate and interrogate the Imperial officer",
+       "skills": "",
+       "dest": "The Imperial Patrol (One Player)",
+       "card": 322
+      }
+     ],
+     "markers": [
+      "Kessel",
+      "Mon Calamari",
+      "Tatooine"
+     ],
+     "final": [
+      {
+       "title": "Cut off the chemical supplies",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 323
+      },
+      {
+       "title": "Destroy the Imperial laboratory on Naboo",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Naboo (Both Players)",
+       "card": 324
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Bail Organa’s newest Fulcrum agent has indicated a large-scale Imperial operation on the Emperor’s home world of Naboo. Imperial scientists and officers alike have begun to assemble and are under the leadership of a team of chemical engineers. Organa needs a team to investigate and, if needed, disrupt the project.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Assemble a skilled squad to disrupt the operation",
+       "text": "Have a combined total of 5 crew that have 2 skills.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "inf",
+       "title": "Outfit yourselves with the proper gear",
+       "text": "Have gear totaling at least 10,000 credits.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "1",
+       "title": "Make contact with the Rebel Alliance",
+       "text": "Encounter the Ryloth Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Do recon work on Naboo",
+       "text": "Encounter the Naboo Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Organa supplies you with the location of an Imperial scientist and Imperial officer who have yet to join the project on Naboo. You must interrogate them to learn how to infiltrate and disrupt the project.",
+     "jobs": [
+      {
+       "title": "Locate and interrogate the Imperial scientist",
+       "skills": "",
+       "dest": "Cantonica (One Player)",
+       "card": 325
+      },
+      {
+       "title": "Locate and interrogate the Imperial officer",
+       "skills": "",
+       "dest": "The Imperial Patrol (Two Players)",
+       "card": 326
+      }
+     ],
+     "markers": [
+      "Kessel",
+      "Mon Calamari",
+      "Tatooine"
+     ],
+     "final": [
+      {
+       "title": "Cut off the chemical supplies",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 327
+      },
+      {
+       "title": "Destroy the Imperial laboratory on Naboo",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Naboo (All Players)",
+       "card": 328
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Bail Organa’s newest Fulcrum agent has indicated a large-scale Imperial operation on the Emperor’s home world of Naboo. Imperial scientists and officers alike have begun to assemble and are under the leadership of a team of chemical engineers. Organa needs a team to investigate and, if needed, disrupt the project.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Assemble a skilled squad to disrupt the operation",
+       "text": "Have a combined total of 6 crew that have 2 skills.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "inf",
+       "title": "Outfit yourselves with the proper gear",
+       "text": "Have gear totaling at least 10,000 credits.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "1",
+       "title": "Make contact with the Rebel Alliance",
+       "text": "Encounter the Ryloth Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Do recon work on Naboo",
+       "text": "Encounter the Naboo Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Organa supplies you with the location of an Imperial scientist and Imperial officer who have yet to join the project on Naboo. You must interrogate them to learn how to infiltrate and disrupt the project.",
+     "jobs": [
+      {
+       "title": "Locate and interrogate the Imperial scientist",
+       "skills": "",
+       "dest": "Cantonica (Two Players)",
+       "card": 329
+      },
+      {
+       "title": "Locate and interrogate the Imperial officer",
+       "skills": "",
+       "dest": "The Imperial Patrol (Two Players)",
+       "card": 330
+      }
+     ],
+     "markers": [
+      "Kessel",
+      "Mon Calamari",
+      "Tatooine"
+     ],
+     "final": [
+      {
+       "title": "Cut off the chemical supplies",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 331
+      },
+      {
+       "title": "Destroy the Imperial laboratory on Naboo",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Naboo (All Players)",
+       "card": 332
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Crew · Gear"
+ },
+ {
+  "id": "keeper",
+  "name": "My Brother’s Keeper",
+  "stars": 1,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Matwe, a prominent smuggler employed by the Pyke Syndicate, has a plan for freeing his brother, Rikard, from his forced servitude. The Pykes are watching the brothers closely, so Matwe is looking for a crew that can be both discrete and efficient.",
+     "rows": [
+      {
+       "icon": "dash",
+       "title": "Give Matwe funding to keep the Pykes happy",
+       "text": "Place a 5,000 credit token on each marker of this step.",
+       "who": "Any Player",
+       "slots": 3
+      },
+      {
+       "icon": "dash",
+       "title": "Establish yourselves as smugglers",
+       "text": "Deliver a total of 4 illegal cargo.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "1",
+       "title": "Make contact with the Pykes",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Create relationships with other smugglers",
+       "text": "Encounter the Takodana Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " With the Pykes pacified and unsuspicious, Matwe is ready to put his plan into action. Your crew must create a conflict with the Hutt Cartel and help Rikard escape and fake his death.",
+     "jobs": [
+      {
+       "title": "Agitate the Syndicate, while implicating the Hutts",
+       "skills": "Tactics, Stealth, Space Combat",
+       "dest": "The Syndicate Patrol (One Player)",
+       "card": 341
+      },
+      {
+       "title": "Agitate the Hutts, while implicating the Syndicate",
+       "skills": "Influence, Strength, Space Combat",
+       "dest": "The Hutt Patrol (One Player)",
+       "card": 342
+      }
+     ],
+     "markers": [
+      "Naboo",
+      "Cantonica",
+      "Nal Hutta"
+     ],
+     "final": [
+      {
+       "title": "Arrange Rikard’s inclusion in the Syndicate response",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 343
+      },
+      {
+       "title": "Bring an end to Rikard’s service",
+       "skills": "All Skills, Space Combat",
+       "dest": "The Maelstrom (Both Players)",
+       "card": 344
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Matwe, a prominent smuggler employed by the Pyke Syndicate, has a plan for freeing his brother, Rikard, from his forced servitude. The Pykes are watching the brothers closely, so Matwe is looking for a crew that can be both discrete and efficient.",
+     "rows": [
+      {
+       "icon": "dash",
+       "title": "Give Matwe funding to keep the Pykes happy",
+       "text": "Place a 5,000 credit token on each marker of this step.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "dash",
+       "title": "Establish yourselves as smugglers",
+       "text": "Deliver a total of 5 illegal cargo.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "1",
+       "title": "Make contact with the Pykes",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Create relationships with other smugglers",
+       "text": "Encounter the Takodana Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " With the Pykes pacified and unsuspicious, Matwe is ready to put his plan into action. Your crew must create a conflict with the Hutt Cartel and help Rikard escape and fake his death.",
+     "jobs": [
+      {
+       "title": "Agitate the Syndicate, while implicating the Hutts",
+       "skills": "Tactics, Stealth, Space Combat",
+       "dest": "The Syndicate Patrol (Two Players)",
+       "card": 345
+      },
+      {
+       "title": "Agitate the Hutts, while implicating the Syndicate",
+       "skills": "Influence, Strength, Space Combat",
+       "dest": "The Hutt Patrol (One Player)",
+       "card": 346
+      }
+     ],
+     "markers": [
+      "Naboo",
+      "Cantonica",
+      "Nal Hutta"
+     ],
+     "final": [
+      {
+       "title": "Arrange Rikard’s inclusion in the Syndicate response",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 347
+      },
+      {
+       "title": "Bring an end to Rikard’s service",
+       "skills": "All Skills, Space Combat",
+       "dest": "The Maelstrom (All Players)",
+       "card": 348
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Matwe, a prominent smuggler employed by the Pyke Syndicate, has a plan for freeing his brother, Rikard, from his forced servitude. The Pykes are watching the brothers closely, so Matwe is looking for a crew that can be both discrete and efficient.",
+     "rows": [
+      {
+       "icon": "dash",
+       "title": "Give Matwe funding to keep the Pykes happy",
+       "text": "Place a 10,000 credit token on each marker of this step.",
+       "who": "Any Player",
+       "slots": 3
+      },
+      {
+       "icon": "dash",
+       "title": "Establish yourselves as smugglers",
+       "text": "Deliver a total of 6 illegal cargo.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Make contact with the Pykes",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Create relationships with other smugglers",
+       "text": "Encounter the Takodana Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " With the Pykes pacified and unsuspicious, Matwe is ready to put his plan into action. Your crew must create a conflict with the Hutt Cartel and help Rikard escape and fake his death.",
+     "jobs": [
+      {
+       "title": "Agitate the Syndicate, while implicating the Hutts",
+       "skills": "Tactics, Stealth, Space Combat",
+       "dest": "The Syndicate Patrol (Two Players)",
+       "card": 349
+      },
+      {
+       "title": "Agitate the Hutts, while implicating the Syndicate",
+       "skills": "Influence, Strength, Space Combat",
+       "dest": "The Hutt Patrol (Two Players)",
+       "card": 350
+      }
+     ],
+     "markers": [
+      "Naboo",
+      "Cantonica",
+      "Nal Hutta"
+     ],
+     "final": [
+      {
+       "title": "Arrange Rikard’s inclusion in the Syndicate response",
+       "skills": "All Skills, Space Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 351
+      },
+      {
+       "title": "Bring an end to Rikard’s service",
+       "skills": "All Skills, Space Combat",
+       "dest": "The Maelstrom (All Players)",
+       "card": 352
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Credits · Illegal Cargo"
+ },
+ {
+  "id": "touch",
+  "name": "A Touch of Darkness",
+  "stars": 2,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Madelin Sun, The Archivist, has been given a lead regarding a mysterious artifact that is rumored to have fearsome powers. She is looking for a crew that can delve into history and danger alike to follow up on this lead and retrieve the artifact.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Create positive relationships with the major factions",
+       "text": "Have no negative reputation with any faction.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Put your skills to the test",
+       "text": "Complete a combined total of 5 jobs.",
+       "who": "Any Player",
+       "slots": 5
+      },
+      {
+       "icon": "1",
+       "title": "Ingratiate yourself with the eccentric elite",
+       "text": "Encounter the Cantonica Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Prove yourself against the unnatural",
+       "text": "Encounter the Maelstrom Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " The Archivist enlists your crew to gain access to the ancient Sith fortress and procure the artifact. Access to the fortress is made easier by secret knowledge passed down through generations.",
+     "jobs": [
+      {
+       "title": "Learn the secret of accessing the fortress from the Quarren",
+       "skills": "",
+       "dest": "Mon Calamari (One Player)",
+       "card": 361
+      },
+      {
+       "title": "Learn the secret of accessing the fortress from the codex",
+       "skills": "",
+       "dest": "Takodana (One Player)",
+       "card": 362
+      }
+     ],
+     "markers": [
+      "Spinward Core",
+      "Takodana",
+      "The Ring of Kafrene"
+     ],
+     "final": [
+      {
+       "title": "Access the fortress and procure the artifact",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 363
+      },
+      {
+       "title": "Deliver the artifact to the Archivist",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Tatooine (Both Players)",
+       "card": 364
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Madelin Sun, The Archivist, has been given a lead regarding a mysterious artifact that is rumored to have fearsome powers. She is looking for a crew that can delve into history and danger alike to follow up on this lead and retrieve the artifact.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Create positive relationships with the major factions",
+       "text": "Have no negative reputation with any faction.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Put your skills to the test",
+       "text": "Complete a combined total of 6 jobs.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Ingratiate yourself with the eccentric elite",
+       "text": "Encounter the Cantonica Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Prove yourself against the unnatural",
+       "text": "Encounter the Maelstrom Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " The Archivist enlists your crew to gain access to the ancient Sith fortress and procure the artifact. Access to the fortress is made easier by secret knowledge passed down through generations.",
+     "jobs": [
+      {
+       "title": "Learn the secret of accessing the fortress from the Quarren",
+       "skills": "",
+       "dest": "Mon Calamari (Two Players)",
+       "card": 365
+      },
+      {
+       "title": "Learn the secret of accessing the fortress from the codex",
+       "skills": "",
+       "dest": "Takodana (One Player)",
+       "card": 366
+      }
+     ],
+     "markers": [
+      "Spinward Core",
+      "Takodana",
+      "The Ring of Kafrene"
+     ],
+     "final": [
+      {
+       "title": "Access the fortress and procure the artifact",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 367
+      },
+      {
+       "title": "Deliver the artifact to the Archivist",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Tatooine (All Players)",
+       "card": 368
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Madelin Sun, The Archivist, has been given a lead regarding a mysterious artifact that is rumored to have fearsome powers. She is looking for a crew that can delve into history and danger alike to follow up on this lead and retrieve the artifact.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Create positive relationships with the major factions",
+       "text": "Have no negative reputation with any faction.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "dash",
+       "title": "Put your skills to the test",
+       "text": "Complete a combined total of 8 jobs.",
+       "who": "Any Player",
+       "slots": 8
+      },
+      {
+       "icon": "1",
+       "title": "Ingratiate yourself with the eccentric elite",
+       "text": "Encounter the Cantonica Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Prove yourself against the unnatural",
+       "text": "Encounter the Maelstrom Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " The Archivist enlists your crew to gain access to the ancient Sith fortress and procure the artifact. Access to the fortress is made easier by secret knowledge passed down through generations.",
+     "jobs": [
+      {
+       "title": "Learn the secret of accessing the fortress from the Quarren",
+       "skills": "",
+       "dest": "Mon Calamari (Two Players)",
+       "card": 369
+      },
+      {
+       "title": "Learn the secret of accessing the fortress from the codex",
+       "skills": "",
+       "dest": "Takodana (Two Players)",
+       "card": 370
+      }
+     ],
+     "markers": [
+      "Spinward Core",
+      "Takodana",
+      "The Ring of Kafrene"
+     ],
+     "final": [
+      {
+       "title": "Access the fortress and procure the artifact",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 371
+      },
+      {
+       "title": "Deliver the artifact to the Archivist",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Tatooine (All Players)",
+       "card": 372
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Positive Reputation · Jobs"
+ },
+ {
+  "id": "crimson",
+  "name": "A Rising Star in Crimson Dawn",
+  "stars": 3,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " A mysterious woman called Q enlists your help in implicating Dryden Vos in collusion with the Hutt Council, an offense that won't be overlooked by his superiors. She needs a crew that can be effective and discrete to work for her so she can keep her hands clean.",
+     "rows": [
+      {
+       "icon": "dash",
+       "title": "Get an inside man on Dryden’s ship, the False Light",
+       "text": "Eliminate a crew (remove from game) that has Stealth and/or Influence on Ord Mantell.",
+       "who": "Any Player",
+       "slots": 1
+      },
+      {
+       "icon": "dash",
+       "title": "Prove your resourcefulness",
+       "text": "Complete a combined total of 6 jobs.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Gain the trust of the Syndicate",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Gather intel on the Hutt Council",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Q lets you know that things are in place to turn Dryden Vos’ life upside down. All you need to do is make some Crimson Dawn shipments disappear, steal a valuable piece of cargo from the Hutts and plant evidence that Vos is working with the Hutts so he will take the fall.",
+     "jobs": [
+      {
+       "title": "Create a disruption in Crimson Dawn’s supply train",
+       "skills": "Stealth, Tactics, Ground Combat",
+       "dest": "Takodana (One Player)",
+       "card": 381
+      },
+      {
+       "title": "Create a disruption in Crimson Dawn’s supply train",
+       "skills": "Piloting, Tech, Ship Combat",
+       "dest": "The Syndicate Patrol (One Player)",
+       "card": 382
+      }
+     ],
+     "markers": [
+      "The Trailing Core",
+      "Nal Hutta",
+      "Mon Calamari"
+     ],
+     "final": [
+      {
+       "title": "Steal a stash of Beskar from the Hutts",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 383
+      },
+      {
+       "title": "Plant the evidence on the False Light",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cantonica (Both Players)",
+       "card": 384
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " A mysterious woman called Q enlists your help in implicating Dryden Vos in collusion with the Hutt Council, an offense that won't be overlooked by his superiors. She needs a crew that can be effective and discrete to work for her so she can keep her hands clean.",
+     "rows": [
+      {
+       "icon": "dash",
+       "title": "Get an inside man on Dryden’s ship, the False Light",
+       "text": "Eliminate a crew (remove from game) that has Stealth and/or Influence on Ord Mantell.",
+       "who": "Any Player",
+       "slots": 1
+      },
+      {
+       "icon": "dash",
+       "title": "Prove your resourcefulness",
+       "text": "Complete a combined total of 7 jobs.",
+       "who": "Any Player",
+       "slots": 7
+      },
+      {
+       "icon": "1",
+       "title": "Gain the trust of the Syndicate",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Gather intel on the Hutt Council",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Q lets you know that things are in place to turn Dryden Vos’ life upside down. All you need to do is make some Crimson Dawn shipments disappear, steal a valuable piece of cargo from the Hutts and plant evidence that Vos is working with the Hutts so he will take the fall.",
+     "jobs": [
+      {
+       "title": "Create a disruption in Crimson Dawn’s supply train",
+       "skills": "Stealth, Tactics, Ground Combat",
+       "dest": "Takodana (One Player)",
+       "card": 385
+      },
+      {
+       "title": "Create a disruption in Crimson Dawn’s supply train",
+       "skills": "Piloting, Tech, Ship Combat",
+       "dest": "The Syndicate Patrol (Two Players)",
+       "card": 386
+      }
+     ],
+     "markers": [
+      "The Trailing Core",
+      "Nal Hutta",
+      "Mon Calamari"
+     ],
+     "final": [
+      {
+       "title": "Steal a stash of Beskar from the Hutts",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 387
+      },
+      {
+       "title": "Plant the evidence on the False Light",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cantonica (All Players)",
+       "card": 388
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " A mysterious woman called Q enlists your help in implicating Dryden Vos in collusion with the Hutt Council, an offense that won't be overlooked by his superiors. She needs a crew that can be effective and discrete to work for her so she can keep her hands clean.",
+     "rows": [
+      {
+       "icon": "dash",
+       "title": "Get an inside man on Dryden’s ship, the False Light",
+       "text": "Eliminate a crew (remove from game) that has Stealth and/or Influence on Ord Mantell.",
+       "who": "Any Player",
+       "slots": 1
+      },
+      {
+       "icon": "dash",
+       "title": "Prove your resourcefulness",
+       "text": "Complete a combined total of 8 jobs.",
+       "who": "Any Player",
+       "slots": 8
+      },
+      {
+       "icon": "1",
+       "title": "Gain the trust of the Syndicate",
+       "text": "Encounter the Kessel Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Gather intel on the Hutt Council",
+       "text": "Encounter the Nal Hutta Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " Q lets you know that things are in place to turn Dryden Vos’ life upside down. All you need to do is make some Crimson Dawn shipments disappear, steal a valuable piece of cargo from the Hutts and plant evidence that Vos is working with the Hutts so he will take the fall.",
+     "jobs": [
+      {
+       "title": "Create a disruption in Crimson Dawn’s supply train",
+       "skills": "Stealth, Tactics, Ground Combat",
+       "dest": "Takodana (Two Players)",
+       "card": 389
+      },
+      {
+       "title": "Create a disruption in Crimson Dawn’s supply train",
+       "skills": "Piloting, Tech, Ship Combat",
+       "dest": "The Syndicate Patrol (Two Players)",
+       "card": 390
+      }
+     ],
+     "markers": [
+      "The Trailing Core",
+      "Nal Hutta",
+      "Mon Calamari"
+     ],
+     "final": [
+      {
+       "title": "Steal a stash of Beskar from the Hutts",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 391
+      },
+      {
+       "title": "Plant the evidence on the False Light",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cantonica (All Players)",
+       "card": 392
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Crew (Stealth/Influence) · Jobs"
+ },
+ {
+  "id": "sunrise",
+  "name": "A Red Sunrise on Ryloth",
+  "stars": 4,
+  "players": {
+   "2": {
+    "A": {
+     "intro": " Dryden Vos is looking for a team to further disrupt the war torn planet of Ryloth to allow Crimson Dawn to assert control. He is looking for the right group of agitators for the job, and will reward success and ambition with a place of power and wealth in his organization.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Recruit a large enough crew",
+       "text": "Have a combined total of 4 crew members.",
+       "who": "Any Player",
+       "slots": 4
+      },
+      {
+       "icon": "dash",
+       "title": "Establish yourself as capable agitators",
+       "text": "Win a combined total of 6 combats.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Create connections in the Syndicate",
+       "text": "Encounter the Ord Mantell Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Make contact with the Hutts",
+       "text": "Encounter the Tatooine Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " It is time to isolate Ryloth by cutting off Rebel support, then by redirecting Rebel reinforcements away from the planet. Then, seize the opportunity to establish Crimson Dawn as the new rulers of Ryloth.",
+     "jobs": [
+      {
+       "title": "Cut off Rebel Support to Ryloth from Mon Calamari",
+       "skills": "Influence, Stealth, Ground Combat",
+       "dest": "Mon Calamari (One Player)",
+       "card": 401
+      },
+      {
+       "title": "Cut off Rebel Support to Ryloth from the Rebel Fleet",
+       "skills": "Piloting, Tactics, Ship Combat",
+       "dest": "The Rebel Patrol (One Player)",
+       "card": 402
+      }
+     ],
+     "markers": [
+      "Ord Mantell",
+      "The Trailing Core",
+      "Takodana"
+     ],
+     "final": [
+      {
+       "title": "Redirect Rebel Reinforcement away from Ryloth",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (Both Players)",
+       "card": 403
+      },
+      {
+       "title": "Assert the power of Crimson Dawn on Ryloth",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Ryloth (Both Players)",
+       "card": 404
+      }
+     ]
+    }
+   },
+   "3": {
+    "A": {
+     "intro": " Dryden Vos is looking for a team to further disrupt the war torn planet of Ryloth to allow Crimson Dawn to assert control. He is looking for the right group of agitators for the job, and will reward success and ambition with a place of power and wealth in his organization.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Recruit a large enough crew",
+       "text": "Have a combined total of 6 crew members.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "dash",
+       "title": "Establish yourself as capable agitators",
+       "text": "Win a combined total of 7 combats.",
+       "who": "Any Player",
+       "slots": 7
+      },
+      {
+       "icon": "1",
+       "title": "Create connections in the Syndicate",
+       "text": "Encounter the Ord Mantell Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Make contact with the Hutts",
+       "text": "Encounter the Tatooine Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " It is time to isolate Ryloth by cutting off Rebel support, then by redirecting Rebel reinforcements away from the planet. Then, seize the opportunity to establish Crimson Dawn as the new rulers of Ryloth.",
+     "jobs": [
+      {
+       "title": "Cut off Rebel Support to Ryloth from Mon Calamari",
+       "skills": "Influence, Stealth, Ground Combat",
+       "dest": "Mon Calamari (One Player)",
+       "card": 405
+      },
+      {
+       "title": "Cut off Rebel Support to Ryloth from the Rebel Fleet",
+       "skills": "Piloting, Tactics, Ship Combat",
+       "dest": "The Rebel Patrol (Two Players)",
+       "card": 406
+      }
+     ],
+     "markers": [
+      "Ord Mantell",
+      "The Trailing Core",
+      "Takodana"
+     ],
+     "final": [
+      {
+       "title": "Redirect Rebel Reinforcement away from Ryloth",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (All Players)",
+       "card": 407
+      },
+      {
+       "title": "Assert the power of Crimson Dawn on Ryloth",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Ryloth (All Players)",
+       "card": 408
+      }
+     ]
+    }
+   },
+   "4": {
+    "A": {
+     "intro": " Dryden Vos is looking for a team to further disrupt the war torn planet of Ryloth to allow Crimson Dawn to assert control. He is looking for the right group of agitators for the job, and will reward success and ambition with a place of power and wealth in his organization.",
+     "rows": [
+      {
+       "icon": "inf",
+       "title": "Recruit a large enough crew",
+       "text": "Have a combined total of 8 crew members.",
+       "who": "Any Player",
+       "slots": 8
+      },
+      {
+       "icon": "dash",
+       "title": "Establish yourself as capable agitators",
+       "text": "Win a combined total of 6 combats against enemies strength 5 or higher.",
+       "who": "Any Player",
+       "slots": 6
+      },
+      {
+       "icon": "1",
+       "title": "Create connections in the Syndicate",
+       "text": "Encounter the Ord Mantell Space.",
+       "who": "Each Player",
+       "slots": "each"
+      },
+      {
+       "icon": "2",
+       "title": "Make contact with the Hutts",
+       "text": "Encounter the Tatooine Space.",
+       "who": "Each Player",
+       "slots": "each"
+      }
+     ]
+    },
+    "B": {
+     "intro": " It is time to isolate Ryloth by cutting off Rebel support, then by redirecting Rebel reinforcements away from the planet. Then, seize the opportunity to establish Crimson Dawn as the new rulers of Ryloth.",
+     "jobs": [
+      {
+       "title": "Cut off Rebel Support to Ryloth from Mon Calamari",
+       "skills": "Influence, Stealth, Ground Combat",
+       "dest": "Mon Calamari (Two Players)",
+       "card": 409
+      },
+      {
+       "title": "Cut off Rebel Support to Ryloth from the Rebel Fleet",
+       "skills": "Piloting, Tactics, Ship Combat",
+       "dest": "The Rebel Patrol (Two Players)",
+       "card": 410
+      }
+     ],
+     "markers": [
+      "Ord Mantell",
+      "The Trailing Core",
+      "Takodana"
+     ],
+     "final": [
+      {
+       "title": "Redirect Rebel Reinforcement away from Ryloth",
+       "skills": "All Skills, Ship Combat",
+       "dest": "Cooperative Objective Marker (Three Players)",
+       "card": 411
+      },
+      {
+       "title": "Assert the power of Crimson Dawn on Ryloth",
+       "skills": "All Skills, Ground Combat",
+       "dest": "Ryloth (All Players)",
+       "card": 412
+      }
+     ]
+    }
+   }
+  },
+  "tags": "Crew · Ground/Space Combats"
+ }
+]

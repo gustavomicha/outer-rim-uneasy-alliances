@@ -1,10 +1,12 @@
 // Service worker: keeps the whole app on the device so it works offline and can be installed.
-// CACHE is stamped with a hash of index.html at build time, so a new build replaces the old copy.
+// CACHE is stamped with a hash of the pages at build time, so a new build replaces the old copy.
 const CACHE = "__CACHE__";
-const ASSETS = ["./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+const PAGES = ["./index.html", "./v2.html", "./v3.html"];
+const ASSETS = [...PAGES, "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  // "reload" skips the HTTP cache, which could still hold pages from the previous build
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS.map(a => new Request(a, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", e => {
@@ -18,9 +20,10 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET") return;
-  // every navigation (including the start URL) is answered with the cached page
   if (req.mode === "navigate") {
-    e.respondWith(caches.match("./index.html").then(hit => hit || fetch(req)));
+    const file = new URL(req.url).pathname.split("/").pop();
+    const page = PAGES.find(p => p === `./${file}`) || "./index.html";
+    e.respondWith(caches.match(page).then(hit => hit || fetch(req)));
     return;
   }
   e.respondWith(
@@ -30,6 +33,6 @@ self.addEventListener("fetch", e => {
         caches.open(CACHE).then(c => c.put(req, copy));
       }
       return res;
-    }).catch(() => caches.match("./index.html")))
+    }))
   );
 });

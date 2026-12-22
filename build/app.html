@@ -768,6 +768,8 @@ function cardActions(id, { big = false } = {}) {
 
 
 // ------------------------------------------------------------------ views
+// only on the site: a downloaded copy is a single file with no menu next to it
+const MENU_LINK = location.protocol.startsWith("http") ? `<a class="btn" href="./">← Change version</a>` : "";
 const hex = v => `<span class="hex"><span>${v}</span></span>`;
 const logo = `<div class="logo"><span class="sw">STAR WARS</span><span class="or">OUTER RIM</span><span class="ua">UNEASY ALLIANCES</span></div>`;
 
@@ -928,6 +930,7 @@ function renderSetup() {
     </div>
     <p class="intro">A fan-made cooperative expansion by Mike Schoenfeld (v2.2.01). Set up the base game as normal (no Ambitions or Favors), then choose your scenario here.</p>
     <p style="text-align:center;margin:0 0 6px">
+      ${MENU_LINK}
       <button data-a="rules">Read the rules of the expansion</button>
       <button data-a="install">⬇ Click here to play locally</button>
     </p>
@@ -1088,7 +1091,7 @@ function installHTML() {
     <h4>Install it as an app</h4>
     ${top}
     <h4>Or download the file</h4>
-    <div class="big"><a class="btn primary" href="index.html" download="uneasy-alliances.html">Download index.html</a>
+    <div class="big"><a class="btn primary" href="v2.html" download="uneasy-alliances-v2.html">Download v2.html</a>
       <span class="note">About 6.6 MB.</span></div>
     <p>Everything — all the cards, fonts and icons — lives inside that single file. Save it anywhere and open it by
       double-clicking; it needs no server and no internet. Handy for keeping a copy with your game box, or passing it
