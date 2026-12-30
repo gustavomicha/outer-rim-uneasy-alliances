@@ -388,6 +388,8 @@ a.btn {
 a.btn:hover { background: #fff; box-shadow: 0 1px 6px rgba(43,110,143,.35); }
 a.btn.primary { background: var(--blue); color: #fff; }
 a.btn.primary:hover { background: var(--blue-dark); }
+.oldversion { text-align: center; margin: 0 0 6px; font-size: 14px; color: var(--muted); }
+.oldversion a { color: var(--blue); }
 .install .note { color: var(--muted); font-size: 14px; }
 
 /* ---------- setup ---------- */
@@ -802,8 +804,13 @@ function cardActions(id, { big = false } = {}) {
 
 
 // ------------------------------------------------------------------ views
-// only on the site: a downloaded copy is a single file with no menu next to it
-const MENU_LINK = location.protocol.startsWith("http") ? `<a class="btn" href="./">← Change version</a>` : "";
+// only on the site: a downloaded copy is a single file with no V2 next to it
+function oldVersionLink() {
+  if (!location.protocol.startsWith("http")) return "";
+  let hasSave = false;
+  try { hasSave = !!localStorage.getItem("uneasy-alliances-save-v1"); } catch (e) {}
+  return `<p class="oldversion"><a href="v2.html">Play the old V2</a>${hasSave ? " — you have a saved game there" : ""}</p>`;
+}
 const hex = v => `<span class="hex"><span>${v}</span></span>`;
 const logo = `<div class="logo"><span class="sw">STAR WARS</span><span class="or">OUTER RIM</span><span class="ua">UNEASY ALLIANCES V3</span></div>`;
 
@@ -981,10 +988,10 @@ function renderSetup() {
     </div>
     <p class="intro">A fan-made cooperative expansion by Mike Schoenfeld (v3.1.01), for 2 to 4 players. Set up the base game as normal (no Ambitions or Favors), then choose your scenario here.</p>
     <p style="text-align:center;margin:0 0 6px">
-      ${MENU_LINK}
       <button data-a="rules">Read the rules of the expansion</button>
       <button data-a="install">⬇ Click here to play locally</button>
     </p>
+    ${oldVersionLink()}
     ${saved ? `<section class="panel summary"><header><h2>Saved Game</h2></header><div class="inner"><div><strong>${esc(SCEN[saved.scenario].name)}</strong><br><span class="muted">${DIFF[saved.difficulty].label} · ${saved.players} players · ${saved.eventDeck.length} event cards left</span></div><div class="spacer"></div><button class="primary" data-a="resume">Continue game</button></div></section>` : ""}
     <div class="step"><h2 class="title-outline">1 · Number of Players</h2></div>
     <div class="diffs counts">${counts}</div>
@@ -1149,7 +1156,7 @@ function installHTML() {
     <h4>Install it as an app</h4>
     ${top}
     <h4>Or download the file</h4>
-    <div class="big"><a class="btn primary" href="v3.html" download="uneasy-alliances-v3.html">Download v3.html</a>
+    <div class="big"><a class="btn primary" href="index.html" download="uneasy-alliances-v3.html">Download the app</a>
       <span class="note">About 16 MB.</span></div>
     <p>Everything — all the cards, fonts and icons — lives inside that single file. Save it anywhere and open it by
       double-clicking; it needs no server and no internet. Handy for keeping a copy with your game box, or passing it

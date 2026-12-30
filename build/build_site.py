@@ -1,9 +1,8 @@
-"""Build the start page that asks which version to play, and the files that make the site installable.
+"""Build the files that make the site installable, and the page that forwards the old v3.html address.
 
-Usage: python build/build_site.py   (run it last: the offline cache is stamped with the contents of every page)
+Usage: python build/build_site.py   (run it last: the offline cache is stamped with the contents of the pages)
 """
-from common import ROOT, write_page, write_pwa_files
+from common import ROOT, write_pwa_files
 
-INDEX = ROOT / "index.html"
-write_page(ROOT / "build" / "launcher.html", INDEX)
-write_pwa_files([INDEX, ROOT / "v2.html", ROOT / "v3.html"])
+(ROOT / "v3.html").write_text((ROOT / "build" / "redirect_v3.html").read_text())
+write_pwa_files([ROOT / "index.html", ROOT / "v2.html"])

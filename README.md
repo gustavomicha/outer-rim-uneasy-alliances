@@ -6,15 +6,15 @@ and cutting hundreds of cards.
 
 **▶ Play: https://gustavomicha.github.io/outer-rim-uneasy-alliances/**
 
-The start page asks which version to play:
+It opens on version 3, the current one. Version 2 is still there, from the *Play the old V2* link on the start screen:
 
-| | Version 2 (v2.2.01) | Version 3 (v3.1.01) |
+| | Version 3 (v3.1.01) | Version 2 (v2.2.01) |
 |---|---|---|
-| Players | 2 | 2 to 4 |
-| Scenarios | 8 | 16, with rewards to earn |
-| Event cards | 78 | 152 |
-| Co-op jobs | 8 | 32 |
-| Numbered cards | #101–148 | #101–420 |
+| Players | 2 to 4 | 2 |
+| Scenarios | 16, with rewards to earn | 8 |
+| Event cards | 152 | 78 |
+| Co-op jobs | 32 | 8 |
+| Numbered cards | #101–420 | #101–148 |
 
 Each version is a single self-contained HTML file: no server, no install, no internet needed once loaded.
 Your game is saved in the browser, so closing the tab doesn't lose it, and each version keeps its own save.
@@ -47,10 +47,10 @@ install dialog where that is supported, and a direct download of that version as
   browser menu → *Install Uneasy Alliances*. It then opens in its own window, without browser tabs.
 - **Android (Chrome):** menu → *Add to Home screen* / *Install app*.
 - **iPhone / iPad (Safari):** Share → *Add to Home Screen*.
-- **No install at all:** download `v2.html` or `v3.html` (from that button, or from the repo) and open it by
+- **No install at all:** download the page (from that button, or `index.html` / `v2.html` from the repo) and open it by
   double-clicking. The whole app — cards, fonts and icons — lives inside that one file, so it needs nothing else.
 
-Once installed, a service worker keeps the app on the device and it starts offline. When a new version is
+Once installed, a service worker keeps the app on the device and it starts offline (V2 too, once you have opened it). When a new version is
 published, it downloads in the background and a message invites you to reload.
 
 Your game is stored by the browser (localStorage), on that device and browser only. Installed and
@@ -98,14 +98,14 @@ The pages are generated from the expansion PDFs, which are not included in this 
 |---|---|
 | `python build/build.py` | `v2.html` |
 | `python build/extract_v3.py` | `build/scenarios_v3.json`, the text of the V3 sheets, read from the PDF |
-| `python build/build_v3.py` | `v3.html` |
-| `python build/build_site.py` | `index.html` (the start page), the manifest, the icons and the service worker |
+| `python build/build_v3.py` | `index.html` |
+| `python build/build_site.py` | the manifest, the icons, the service worker and `v3.html`, which only forwards to `index.html` |
 
 The scripts cut every card out of the PDFs, check the scenario sheets, card numbers and deck sizes, and inline
 everything (cards, fonts, icons) into each page.
 
 - `build/app.html`, `build/app_v3.html` — the two apps: one template each, with all the markup, styles and logic.
-- `build/launcher.html` — the start page.
+- `build/redirect_v3.html` — forwards the old `v3.html` address.
 - `build/common.py` — what the builds share.
 - `build/app_classic.html` — an earlier dark theme of V2; add it to `TARGETS` in `build/build.py` to build it.
 - `build/scenarios.json` — the text of the V2 scenario sheets.

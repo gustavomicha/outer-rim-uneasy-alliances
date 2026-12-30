@@ -1,4 +1,4 @@
-"""Cut every card out of the Uneasy Alliances V3 PDFs and bundle them into v3.html.
+"""Cut every card out of the Uneasy Alliances V3 PDFs and bundle them into index.html, the main page.
 
 Usage: python build/build_v3.py   (needs pymupdf + pillow; run extract_v3.py first if the sheets changed)
 """
@@ -113,4 +113,4 @@ def handshake_icon():
 
 data = {"scenarios": scenarios, "events": events, "numbered": numbered, "jobs": jobs, "icons": {"handshake": handshake_icon()}}
 print(f"events={len(events)} numbered={len(numbered)} jobs={len(jobs)} images={sum(map(len, images.values())) / 1e6:.1f} MB")
-write_page(ROOT / "build" / "app_v3.html", ROOT / "v3.html", data, images)
+write_page(ROOT / "build" / "app_v3.html", ROOT / "index.html", data, images)
