@@ -1,6 +1,6 @@
 // Service worker: keeps the whole app on the device so it works offline and can be installed.
 // CACHE is stamped with a hash of the pages at build time, so a new build replaces the old copy.
-const CACHE = "uneasy-alliances-068da64e2a47";
+const CACHE = "uneasy-alliances-7a13d615dfc1";
 const PAGES = ["./index.html", "./v2.html", "./v3.html"];
 const ASSETS = [...PAGES, "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 

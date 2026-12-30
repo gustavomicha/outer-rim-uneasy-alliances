@@ -29,11 +29,11 @@ SCEN = [  # id, name, stars, in sheet order (two per page, side A on odd pages)
     ("crimson", "A Rising Star in Crimson Dawn", 3),
     ("sunrise", "A Red Sunrise on Ryloth", 4),
 ]
-# the 4-player sheets that contradict themselves: (scenario, players, row) -> changes
+# mistakes in the 4-player sheets, confirmed by the author: (scenario, players, row) -> changes
 ERRATA = {
     ("fulcrum", 4, 1): {"slots": "each"},
-    ("naboo", 4, 0): {"note": "Printed as 60,000, although the 3-player sheet asks for 90,000."},
-    ("naboo", 4, 1): {"note": "The printed text says 6, but the sheet has 8 circles."},
+    ("naboo", 4, 0): {"text": "Have a combined worth (all players' ships, gear and mods) of at least 120,000 credits."},
+    ("naboo", 4, 1): {"text": "Win a combined total of 8 combats."},
 }
 WHO = r"\((Each Player|Any Players?|All Players|Either Player|Both Players)\)"
 LIGATURES = {"ﬀ": "ff", "ﬁ": "fi", "ﬂ": "fl", "ﬃ": "ffi", "ﬄ": "ffl"}

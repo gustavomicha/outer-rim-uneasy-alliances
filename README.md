@@ -77,8 +77,8 @@ in-browser copies of the same URL share it; a downloaded local file keeps its ow
 - *Stamping Out a Rebel Cell on Lothal*, 3 players: "Resolve Card #2026" is **#206**.
 - *Fulcrum and Lever*, 4 players: the gear goal is for each player but has two circles; the app has four. Its last two
   jobs say "Both Players"; the app says three and all players, like the other 4-player sheets.
-- *A Consuming Light on Naboo*, 4 players: the text asks for 6 combats but there are 8 circles, and for 60,000 credits when
-  the 3-player sheet asks for 90,000. Left as printed, with a note on the sheet.
+- *A Consuming Light on Naboo*, 4 players: the sheet asks for 6 combats and 60,000 credits; the author
+  confirmed it is **8 combats** and **120,000 credits**.
 
 ## Rebuilding it
 

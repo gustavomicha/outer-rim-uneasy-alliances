@@ -2363,18 +2363,16 @@
       {
        "icon": "inf",
        "title": "Outfit yourself properly",
-       "text": "Have a combined worth (all players' ships, gear and mods) of at least 60,000 credits.",
+       "text": "Have a combined worth (all players' ships, gear and mods) of at least 120,000 credits.",
        "who": "All Players",
-       "slots": 1,
-       "note": "Printed as 60,000, although the 3-player sheet asks for 90,000."
+       "slots": 1
       },
       {
        "icon": "dash",
        "title": "Gain the attention of The Partisans",
-       "text": "Win a combined total of 6 combats.",
+       "text": "Win a combined total of 8 combats.",
        "who": "Any Player",
-       "slots": 8,
-       "note": "The printed text says 6, but the sheet has 8 circles."
+       "slots": 8
       },
       {
        "icon": "1",
